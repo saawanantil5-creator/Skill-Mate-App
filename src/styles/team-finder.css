@@ -1,0 +1,128 @@
+/* Team Finder Styles */
+
+.team-finder-section {
+  background-color: var(--card-background);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px var(--shadow);
+  margin-bottom: 2rem;
+}
+
+.team-finder-section h2 {
+  color: var(--text-color);
+  font-size: 1.3rem;
+  margin: 0 0 1.5rem 0;
+}
+
+.skills-selection {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.skill-btn {
+  padding: 0.6rem 1.2rem;
+  border: 2px solid #e5e7eb;
+  background-color: var(--card-background);
+  color: var(--text-color);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.skill-btn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  background-color: rgba(90, 103, 216, 0.05);
+}
+
+.skill-btn.active {
+  background: linear-gradient(135deg, var(--primary-color), #7c3aed);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.results-section {
+  margin: 2rem 0;
+}
+
+.results-section h2 {
+  color: var(--text-color);
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.teammates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.teammate-card {
+  background-color: var(--card-background);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 8px var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.teammate-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px var(--shadow);
+}
+
+.teammate-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid var(--primary-color);
+}
+
+.teammate-card h3 {
+  color: var(--text-color);
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.match-score {
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+
+.status {
+  color: var(--muted-text);
+  font-size: 0.85rem;
+  margin: 0.75rem 0 1rem 0;
+}
+
+.teammate-card .btn {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .team-finder-section {
+    padding: 1.5rem;
+  }
+
+  .teammates-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+
+  .skills-selection {
+    gap: 0.5rem;
+  }
+
+  .skill-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,157 @@
+/* Projects Styles */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.project-card {
+  background-color: var(--card-background);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px var(--shadow);
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+  border-top: 4px solid var(--primary-color);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px var(--shadow);
+}
+
+.project-card h3 {
+  font-size: 1.2rem;
+  color: var(--text-color);
+  margin: 0 0 0.75rem 0;
+}
+
+.project-card .description {
+  color: var(--text-color);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0 0 1rem 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.project-meta {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.status,
+.difficulty {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status {
+  background-color: rgba(34, 197, 94, 0.1);
+  color: #16a34a;
+}
+
+.difficulty {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: #d97706;
+}
+
+.technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tech-badge {
+  background-color: rgba(90, 103, 216, 0.1);
+  color: var(--primary-color);
+  padding: 0.3rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.team-info {
+  color: var(--muted-text);
+  font-size: 0.9rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Project Details Page */
+.project-detail {
+  background-color: var(--card-background);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+.project-detail h1 {
+  font-size: 2rem;
+  color: var(--text-color);
+  margin: 0 0 1rem 0;
+}
+
+.project-detail-meta {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.project-detail-meta span {
+  padding: 0.5rem 1rem;
+  background-color: rgba(90, 103, 216, 0.1);
+  border-radius: 20px;
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.project-detail-description {
+  color: var(--text-color);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.project-detail-section {
+  margin: 2rem 0;
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.project-detail-section h3 {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  margin: 0 0 1rem 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .project-detail {
+    padding: 1.5rem;
+  }
+
+  .project-detail h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Dark Mode */
+.dark .project-detail-section {
+  border-top-color: rgba(255, 255, 255, 0.05);
+}

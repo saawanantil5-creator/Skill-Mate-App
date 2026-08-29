@@ -1,0 +1,20 @@
+:root {
+  --primary-color: #5a67d8; /* Indigo */
+  --primary-color-hover: #434190;
+  --background-color: #f9fafb;
+  --card-background: #ffffff;
+  --text-color: #1a202c;
+  --muted-text: #718096;
+  --shadow: rgba(0, 0, 0, 0.1);
+  --border-radius: 12px;
+  --font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Dark mode variables */
+.dark {
+  --background-color: #1a202c;
+  --card-background: #2d3748;
+  --text-color: #e2e8f0;
+  --muted-text: #a0aec0;
+  --shadow: rgba(255, 255, 255, 0.1);
+}
