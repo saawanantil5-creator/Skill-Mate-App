@@ -15,29 +15,30 @@ services:
       - key: PORT
         value: 5000
       - key: MONGO_URI
-        sync: false # Set in Render Dashboard with your MongoDB Atlas URI
+        sync: false # Enter your MongoDB Atlas URI in the Render prompt
       - key: JWT_SECRET
-        generateValue: true # Render will automatically generate a secure 32+ char random string
+        generateValue: true
       - key: JWT_EXPIRES_IN
         value: 7d
       - key: CLIENT_URL
-        fromStaticSite:
+        fromService:
+          type: web
           name: skillmate-frontend
           property: url
       - key: FRONTEND_URL
-        fromStaticSite:
+        fromService:
+          type: web
           name: skillmate-frontend
           property: url
 
   # ==========================================
   # Frontend Static Site (React 18 + Vite SPA)
   # ==========================================
-  - type: staticSite
+  - type: web
     name: skillmate-frontend
-    plan: free
-    region: oregon
+    runtime: static
     buildCommand: npm install && npm run build
-    publishPath: dist
+    staticPublishPath: ./dist
     routes:
       - type: rewrite
         source: /*
