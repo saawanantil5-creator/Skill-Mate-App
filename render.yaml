@@ -21,15 +21,11 @@ services:
       - key: JWT_EXPIRES_IN
         value: 7d
       - key: CLIENT_URL
-        fromService:
-          type: web
-          name: skillmate-frontend
-          property: url
+        value: https://skillmate-frontend.onrender.com
       - key: FRONTEND_URL
-        fromService:
-          type: web
-          name: skillmate-frontend
-          property: url
+        value: https://skillmate-frontend.onrender.com
+      - key: CORS_ORIGIN
+        value: https://skillmate-frontend.onrender.com
 
   # ==========================================
   # Frontend Static Site (React 18 + Vite SPA)
@@ -45,13 +41,6 @@ services:
         destination: /index.html
     envVars:
       - key: VITE_API_URL
-        fromService:
-          type: web
-          name: skillmate-backend
-          property: url
-          transform: "${url}/api"
+        value: https://skillmate-backend.onrender.com/api
       - key: VITE_SOCKET_URL
-        fromService:
-          type: web
-          name: skillmate-backend
-          property: url
+        value: https://skillmate-backend.onrender.com
